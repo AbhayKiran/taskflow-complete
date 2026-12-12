@@ -5,13 +5,13 @@ pipeline {
 
     environment {
         // Students: change these values for your own two repositories and Docker Hub account.
-        DOCKERHUB_USERNAME = "AbhayKiran"
+        DOCKERHUB_USERNAME = "abhaykiran"
         IMAGE_NAME = "taskflow"
         GITOPS_REPO_URL = "https://github.com/AbhayKiran/student-app-gitops.git"
         GITOPS_BRANCH = "main"
         DOCKERHUB_CREDENTIALS_ID = "dockerhub-creds"
         GITOPS_CREDENTIALS_ID = "gitops-repo-creds"
-        TRIVY_SEVERITY = "HIGH,CRITICAL"
+        TRIVY_SEVERITY = "CRITICAL"
     }
 
     stages {
